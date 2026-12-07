@@ -1,0 +1,28 @@
+# demo: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr
+# config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/config.yaml
+# cmd: /Volumes/gitty-up/transfer/ipynb_processed/.venv/bin/python /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/demo.py --config /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/config.yaml
+# started: 2026-12-07T21:32:31.495879+00:00
+========================================================================
+config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/config.yaml
+wells=28, field shape=(60, 60)
+             x        y    perm
+count    28.00    28.00   28.00
+mean   3078.09  2031.48   90.28
+std    1335.98  1211.02   23.42
+min     508.47    67.80   46.03
+25%    2330.51   949.15   77.87
+50%    3305.08  2101.69   87.44
+75%    3813.56  2898.31  108.58
+max    5000.00  4000.00  129.55
+variogram lags=11, pair counts=[15, 12, 13, 20, 34, 35, 38, 36, 17, 28, 28]
+GPR kernel: 1.07**2 * RBF(length_scale=[1.5, 1.66]) + WhiteKernel(noise_level=0.0145)
+map RMSE vs truth: 3.45
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/images/hero.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/images/true_field_wells.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/images/variogram.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/images/gpr_maps.png
+
+Done.
+log: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/geomodeling-gpr/logs/latest.log
+
+----- exit 0 in 1.75s -----

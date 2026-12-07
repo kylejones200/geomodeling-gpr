@@ -1,0 +1,15 @@
+demo:
+  name: geomodeling-gpr
+  title: Geomodeling — GPR and Variogram
+
+paths:
+  data: data
+  images: images
+
+run:
+  dpi: 140
+  grid_n: 60
+  n_wells: 28
+  seed: 11
+  variogram_lags: 12
+  well_samples_file: well_samples.csv
